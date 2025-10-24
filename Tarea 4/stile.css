@@ -1,0 +1,52 @@
+/* Estilos generales para organizar la página (Opcional) */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f4f4f4;
+}
+section {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 20px;
+}
+h2 {
+    border-bottom: 2px solid #333;
+    padding-bottom: 5px;
+}
+button {
+    cursor: pointer;
+    padding: 8px 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+}
+button:hover {
+    background-color: #0056b3;
+}
+input[type="text"] {
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+/* --- Ejercicio 3: Mostrar/Ocultar --- */
+/* Esta clase 'oculto' será la que manipulemos con JS */
+.oculto {
+    display: none;
+}
+
+/* --- Ejercicio 6: Validación --- */
+/* Estilo para el mensaje de error en rojo */
+#mensaje-ej6.error {
+    color: red;
+    font-weight: bold;
+}
+
+/* Estilo para el mensaje de éxito (opcional pero recomendado) */
+#mensaje-ej6.exito {
+    color: green;
+    font-weight: bold;
+}
